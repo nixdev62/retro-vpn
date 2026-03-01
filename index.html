@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HFDV – Download</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Segoe UI", sans-serif;
+        background: #000814;
+        color: #dce7f7;
+        overflow-x: hidden;
+    }
+
+    .grid {
+        position: fixed;
+        inset: 0;
+        background-image:
+            linear-gradient(rgba(0, 150, 255, 0.08) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(0, 150, 255, 0.08) 1px, transparent 1px);
+        background-size: 40px 40px;
+        animation: gridMove 22s linear infinite;
+        z-index: -1;
+    }
+    @keyframes gridMove {
+        from { background-position: 0 0; }
+        to { background-position: 0 40px; }
+    }
+
+    .hero {
+        text-align: center;
+        padding: 90px 20px 40px;
+    }
+    .title {
+        font-size: 42px;
+        font-weight: 700;
+        color: #4db8ff;
+        text-shadow: 0 0 18px rgba(0,150,255,0.6);
+        animation: fadeIn 1.2s ease-out;
+    }
+    .subtitle {
+        font-size: 18px;
+        opacity: 0.85;
+        margin-top: 10px;
+        animation: fadeIn 1.6s ease-out;
+    }
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card {
+        width: 90%;
+        max-width: 420px;
+        margin: 40px auto;
+        padding: 28px;
+        background: rgba(255,255,255,0.05);
+        border: 1px solid rgba(0,150,255,0.25);
+        border-radius: 16px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 0 22px rgba(0,150,255,0.15);
+        animation: fadeIn 2s ease-out;
+        text-align: center;
+    }
+    .card h2 {
+        margin: 0 0 10px;
+        color: #4db8ff;
+        font-size: 24px;
+        text-shadow: 0 0 10px rgba(0,150,255,0.5);
+    }
+    .card p {
+        opacity: 0.8;
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+    .download-btn {
+        display: inline-block;
+        padding: 14px 30px;
+        background: linear-gradient(90deg, #0078ff, #00c6ff);
+        color: white;
+        font-size: 17px;
+        border-radius: 10px;
+        text-decoration: none;
+        font-weight: 600;
+        box-shadow: 0 0 20px rgba(0,150,255,0.6);
+        transition: 0.25s;
+    }
+    .download-btn:hover {
+        transform: scale(1.06);
+        box-shadow: 0 0 30px rgba(0,150,255,0.9);
+    }
+
+    footer {
+        text-align: center;
+        opacity: 0.5;
+        margin-top: 50px;
+        font-size: 13px;
+        padding-bottom: 20px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="grid"></div>
+
+<div class="hero">
+    <div class="title">HFDV</div>
+    <div class="subtitle">Windows Utility Toolkit</div>
+</div>
+
+<div class="card">
+    <h2>Download Package</h2>
+    <p>Get the full project as a ZIP file.</p>
+
+    <a class="download-btn"
+       href="https://github.com/nixdev62/hidden-full-device-vpn-windows-/archive/refs/heads/main.zip"
+       download>
+       Download ZIP
+    </a>
+</div>
+
+<footer>
+    © 2026 RETRO
+</footer>
+
+</body>
+</html>
